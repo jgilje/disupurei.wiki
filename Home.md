@@ -18,7 +18,7 @@ Checkout the Raspberry Pi crosscompiler
 
     git clone git@github.com:raspberrypi/tools.git
 
-Setup Rasbpian sysroot
+[Setup Rasbpian sysroot](https://github.com/jgilje/disupurei/wiki/Raspberry-Sysroot-Setup)
 
     git clone git@github.com:jgilje/disupurei
     cd disupurei
