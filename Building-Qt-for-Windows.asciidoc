@@ -1,0 +1,18 @@
+* Download and install git - https://git-scm.com/download/win
+* Download and install gstreamer for Windows - http://gstreamer.freedesktop.org/data/pkg/windows/1.6.1/
++
+(Both devel and binary packages are needed). For the binary installer, it's easiest to just install everything :) For the development installation, the default selection _should_ work fine.
+* Download and install a Python 2.7 release - https://www.python.org/ftp/python/
+* Download jom - http://download.qt.io/official_releases/jom/jom.zip
+
+Open "VS2015 Tools command line" for the platform your targeting
+
+[source,bat]
+----
+SET PATH=C:\Python27;%PATH%
+"C:\Program Files\7-Zip\7z" x qt-everywhere-opensource-src-5.5.1.7z
+cd qt-everywhere-opensource-src-5.5.1
+call configure -opensource -confirm-license -skip qtwebkit -skip qtscript -nomake examples -nomake tests -mp -opengl dynamic -prefix %QT_PREFIX%
+jom.exe
+jom.exe install
+----
